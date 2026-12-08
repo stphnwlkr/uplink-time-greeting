@@ -2,9 +2,9 @@
 Contributors: stphnwlkr
 Tags: business hours, countdown, greeting, bricks, etch
 Requires at least: 7.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -55,6 +55,9 @@ Add an Etch Loop block with Target options.uplink_hours_greetings.week and Item 
 Yes. Use [uplink_hours_greetings], [uplink_hours_greetings display="status"], [uplink_hours_greetings display="schedule"], or [uplink_hours_greetings display="special_dates"]. For one saved date, add special_date_mode="single" and special_date="YYYY-MM-DD". Upcoming lists accept special_date_limit, show_message, show_hours, and show_link. Each saved special date can include an optional destination URL and link label.
 
 == Changelog ==
+
+= 1.1.1 =
+* Verified compatibility with WordPress 7.2.
 
 = 1.1.0 =
 * Added a dedicated Uplink Special Dates block with single-date and upcoming-list modes.

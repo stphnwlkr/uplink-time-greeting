@@ -3,7 +3,7 @@
  * Plugin Name: Uplink Hours & Greetings
  * Plugin URI: https://plugins.uplink.press/articles/meet-uplink-hours-and-greetings/
  * Description: Weekly business schedules, live countdowns, greetings, and dates for blocks, Bricks, Etch, and shortcodes.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Author: Steve Walker
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -20,7 +20,7 @@ if (!defined('ABSPATH')) {
 // Define plugin constants
 define('UPLINK_HOURS_GREETINGS_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('UPLINK_HOURS_GREETINGS_PLUGIN_PATH', plugin_dir_path(__FILE__));
-define('UPLINK_HOURS_GREETINGS_PLUGIN_VERSION', '1.1.0');
+define('UPLINK_HOURS_GREETINGS_PLUGIN_VERSION', '1.1.1');
 define('UPLINK_HOURS_GREETINGS_OPTION_NAME', 'ulhgr_settings');
 define('UPLINK_HOURS_GREETINGS_PERMISSIONS_OPTION', 'ulhgr_permissions');
 
